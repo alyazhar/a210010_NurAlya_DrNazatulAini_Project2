@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "590490512419",
+    "project_id": "pickr-app-final",
+    "storage_bucket": "pickr-app-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590490512419:android:368b7321da1e4a70e4d596",
+        "android_client_info": {
+          "package_name": "com.example.a210010_nuralya_drnazatulaini_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf-ddwuTcMvlEtUDOXRZW0l8gF1X3gAqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
